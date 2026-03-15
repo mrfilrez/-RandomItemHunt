@@ -1,0 +1,55 @@
+# ==========================================
+# RandomItemHunt Configuration
+# ==========================================
+
+# Язык сообщений и интерфейса. Поддерживаемые значения: RU, EN.
+# Переключение происходит мгновенно для всех игроков. Необходим перезапуск сервера для смены языка.
+# Plugin language (RU or EN). Switching is instant for all players. Need restart server to change language.
+language: RU
+
+# --- LOBBY VOTING SETTINGS ---
+# This page configures which controls will be available to players in the Lobby.
+# If this setting is set to false, players will not be able to change this setting while waiting.
+voting:
+  # Allow voting for mode (Solo - each for themselves, Duo - in pairs).
+  mode: true
+  # Allow choosing inventory: Shared - resources for two, Separate - separate.
+  shared_inventory: true
+  # Allow choosing world: Shared - everyone in one world, Separate - each team has its own world.
+  world_type: true
+  # Item reroll button. Players can click it to change the target.
+  reroll_item: true
+  # Modifier reroll button. Allows choosing a different debuff for the game.
+  reroll_modifier: true
+  # Allow or disallow PVP between players/teams.
+  pvp: true
+  # 'READY' button. If enabled, the game will start only when everyone votes to start.
+  players_start: true
+  # Show modifier selection menu when it changes.
+  modifier_modal: true
+  # Allow server modifiers (changing time of day, darkness, potion effects).
+  allow_server_modifiers: true
+  # Allow player modifiers (changing FOV, FPS, interface restrictions).
+  allow_user_modifiers: true
+  # Logic on equal votes:
+  # true - on tie automatically selects 'REROLL'.
+  # false - selects the first available option.
+  tiebreaker_favor_reroll: true
+
+# --- DEFAULT SETTINGS ---
+# These parameters are applied if voting for them is disabled above.
+defaults:
+  mode: SOLO
+  shared_inventory: false
+  world_type: SHARED
+  pvp: false
+
+# --- QUICK START PARAMETERS ---
+# These values are saved automatically when changing settings on the 2nd page of the Admin Menu.
+# It is not recommended to change them manually, as they are overwritten by the plugin.
+quick_start:
+  mode: SOLO
+  world_type: SHARED
+  shared_inventory: SEPARATE_INV
+  pvp: OFF
+  modifier: NONE

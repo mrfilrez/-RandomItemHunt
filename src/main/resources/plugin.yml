@@ -1,0 +1,9 @@
+name: RandomItemHunt
+version: '1.0'
+main: me.mrfilrez.randomitem.RandomItemHunt
+api-version: '1.21'
+author: mrfilrez
+commands:
+  itemhunt:
+    description: Основная команда для охоты за предметами
+    usage: /itemhunt
